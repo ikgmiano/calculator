@@ -3,3 +3,77 @@
   padding: 0;
   margin: 0;
 }
+
+body {
+  font-family: 'Orbitron', monospace, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: rgb(233, 233, 233);
+  width: 350px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 6px ridge black;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.result-screen {
+  background-color: rgb(198, 186, 186);
+  text-align: right;
+  height: 60px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  border: 6px inset black;
+  border-radius: 4px;
+}
+
+.keypad {
+  display: flex;
+  flex-flow: row wrap-reverse;
+  justify-content: center;
+  gap: 20px;
+}
+
+.key {
+  background-color: rgb(223, 223, 223);
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  width: 60px;
+  height: 60px;
+  border: 4px outset gray;
+  border-radius: 4px;
+  user-select: none;
+  transition: all 0.05s;
+}
+
+.key:active {
+  border-style: inset;
+  transform: scale(0.95);
+}
+
+.zero,
+.backspace {
+  width: 140px;
+  /* flex-grow: 1; */
+}
+
+.clear {
+  color: white;
+  background-color: red;
+}
+
+.operator {
+  color: white;
+  background-color: black;
+}
