@@ -14,10 +14,10 @@ keypad.addEventListener("click", event => {
 });
 
 const backspaceButton = document.querySelector(".backspace");
-backspaceButton.addEventListener("click", () => truncateFromDisplay());
+backspaceButton.addEventListener("click", truncateFromDisplay);
 
 const clearButton = document.querySelector(".clear");
-clearButton.addEventListener("click", () => clear());
+clearButton.addEventListener("click", clear);
 
 function compute(x, y, operation) {
   let result;
